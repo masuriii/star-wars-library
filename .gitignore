@@ -1,0 +1,13 @@
+/build/
+/.gradle/
+/logs/
+/.idea/
+*.iml
+/out/
+*.log
+*.docx
+*.pdf
+.env
+.env.*
+Thumbs.db
+.DS_Store
